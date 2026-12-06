@@ -1,0 +1,6 @@
+{
+  "name": "OmniSnap",
+  "description": "Universal Work-to-Task Factory that inspects uploaded images, classifies them across 4 assembly lines, and generates ready-to-fire task payloads.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
